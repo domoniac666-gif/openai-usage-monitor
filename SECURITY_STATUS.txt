@@ -1,0 +1,1 @@
+RC3 PRIVATE / NOT RELEASED. RC2 visual test passed elevated. RC3 Python AST passed; Windows runtime, non-admin, cleanup and independent security review pending. No claim of zero risk or quota neutrality.
